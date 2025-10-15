@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "enhanced-miyabi": {
+      "command": "node",
+      "args": [
+        "/home/ubuntu/enhanced-miyabi-mcp/src/server.js"
+      ],
+      "env": {},
+      "description": "Enhanced Miyabi MCP Server for automatic task dispatching and article generation"
+    }
+  }
+}
+
